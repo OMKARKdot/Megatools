@@ -7,6 +7,7 @@ function CodeEditor() {
 
   const runCode = () => {
     try {
+      // eslint-disable-next-line no-new-func
       const func = new Function(code);
       const result = func();
       setOutput(result || '✅ Code executed successfully');

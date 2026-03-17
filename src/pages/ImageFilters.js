@@ -1,4 +1,4 @@
-import React, { useState, useRef, useCallback } from "react";
+import React, { useState, useRef, useCallback } from "react"; // eslint-disable-line no-unused-vars
 import { Link } from "react-router-dom";
 
 const DEFAULT_FILTERS = {

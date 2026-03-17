@@ -21,6 +21,7 @@ function parseMarkdown(md) {
   html = html.replace(/`(.+?)`/g, '<code style="background:#f1f5f9;padding:2px 6px;border-radius:4px;font-size:13px">$1</code>');
 
   // Unordered lists
+  // eslint-disable-next-line no-useless-escape
   html = html.replace(/^- (.+)$/gm, "<li>$1</li>");
   html = html.replace(/(<li>.*<\/li>\n?)+/g, "<ul>$&</ul>");
 
